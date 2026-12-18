@@ -1,0 +1,4 @@
+b540192c8cd5ccc20b9d6d3a28c327650a0b5379ce11380db03da0167298f0b8  SoloFlight-VPN-Linux.deb
+82bbd57c273c96cbe37d9457931f56346885ff96302cf2c1a514fde39bd08e6d  SoloFlight-VPN-Linux.rpm
+5f0b234b5aa662b28b5c407f01e6946d11c9ac0a3983af85124421736d53ea52  SoloFlight-VPN-Mac.dmg
+48cdd979f6347b839b4d5762d70e1a36c8bce3c0a524e73eebfdf245b61e0b3e  SoloFlight-VPN-Windows.exe
